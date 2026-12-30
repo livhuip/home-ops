@@ -17,7 +17,7 @@ spec:
           app:
             image:
               repository: ghcr.io/home-operations/sabnzbd
-              tag: 4.5.5@sha256:f5570c0a370596ab656db6d3baa830b90a6fd9952b71ae805d022a2dcb3db12f
+              tag: 5.2.1@sha256:54aabb92a5d9c403bbe63ec1f6932826bf327331014a0fda86dd7acd7513b628
             env:
               TZ: ${TIMEZONE}
               SABNZBD__PORT: &port 80
